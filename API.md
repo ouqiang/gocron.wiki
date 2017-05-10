@@ -28,5 +28,5 @@ URL地址 `/api/v1/tasklog/remove/{month}`
 {month}表示N个月，取值1-12  
 请求方式 `POST`  
 例: 
-* 删除1月前的日志 `/api/v1/tasklog/remove/1`
-* 删除3月前的日志 `/api/v1/tasklog/remove/3`
+* 删除1个月前的日志 `/api/v1/tasklog/remove/1`
+* 删除3个月前的日志 `/api/v1/tasklog/remove/3`
