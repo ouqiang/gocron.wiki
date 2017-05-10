@@ -23,7 +23,7 @@ URL地址 `/api/v1/tasklog/update-status`
 | result | string | 任务输出内容 |                                  |   
 
 
-## 删除N个月前日志, 可加入定时任务
+## 删除N个月前的任务日志, 可加入定时任务
 URL地址 `/api/v1/tasklog/remove/{month}`   
 {month}表示N个月，取值1-12  
 请求方式 `POST`  
