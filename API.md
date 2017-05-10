@@ -9,8 +9,6 @@
 |   data  | object, null |   附加信息   |                   |
   
 
-
-----------------
 ## 异步任务更新执行结果
 
 URL地址 `/api/v1/tasklog/update-status`   
@@ -23,3 +21,12 @@ URL地址 `/api/v1/tasklog/update-status`
 |   id   | string |    任务id    | 从环境变量`GOCRON_TASK_ID`中获取， |
 | status |   int  | 任务执行结果 |      2: 执行成功 1: 执行失败     |
 | result | string | 任务输出内容 |                                  |   
+
+
+## 删除N个月前日志, 可加入定时任务
+URL地址 `/api/v1/tasklog/remove/{month}`   
+{month}表示N个月，取值1-12  
+请求方式 `POST`  
+例: 
+* 删除1月前的日志 `/api/v1/tasklog/remove/1`
+* 删除3月前的日志 `/api/v1/tasklog/remove/3`
