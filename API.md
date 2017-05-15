@@ -42,4 +42,6 @@ URL地址 `/api/v1/delaytask/push`
 |   url   | string |    回调URL地址    |  |
 | params |   string  | 回调参数 |      JSON格式字符串  |
 
-回调时, 将以POST方式带上参数`params`访问`url`
+### 回调
+将以POST方式带上参数`params`访问`url`, 最长执行时间不能超过300秒  
+接收成功返回纯文本`success`, 返回值非`success`, 最多重试2次(每次间隔30秒)  
