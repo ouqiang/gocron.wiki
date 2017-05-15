@@ -30,3 +30,16 @@ URL地址 `/api/v1/tasklog/remove/{month}`
 例: 
 * 删除1个月前的日志 `/api/v1/tasklog/remove/1`
 * 删除3个月前的日志 `/api/v1/tasklog/remove/3`
+
+## 新增延时任务
+URL地址 `/api/v1/delaytask/push`   
+请求方式 `POST`   
+请求参数    
+
+| 参数名 |  类型  |     含义     |               备注               |
+|:------:|:------:|:------------:|:--------------------------------:|
+| delay | int | 延迟时间 |                                  |   
+|   url   | string |    回调URL地址    |  |
+| params |   string  | 回调参数 |      JSON格式字符串  |
+
+回调时, 将以POST方式带上参数`params`访问`url`
