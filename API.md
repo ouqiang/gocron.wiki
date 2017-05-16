@@ -40,7 +40,7 @@ URL地址 `/api/v1/delaytask/push`
 |:------:|:------:|:------------:|:--------------------------------:|
 | delay | int | 延迟时间,单位秒 |                                  |   
 |   url   | string |    回调URL地址    |  |
-| params |   string  | 回调参数 |      JSON格式字符串  |
+| params |   string  | 回调参数 |       |
 
 ### 回调
 将以POST方式带上参数`params`访问`url`, 最长执行时间不能超过300秒  
