@@ -1,4 +1,27 @@
-## API返回值
+-----------
+
+
+## 参数及加密方法
+> 使用API前请在配置文件conf/app.ini中配置 api.key, api.secret
+
+| 参数名 |  类型  |     含义     |               备注               |
+|:------:|:------:|:------------:|:--------------------------------:|
+|   time   | int |    Unix时间戳(秒)    | 例: 1495519926 |
+| sign |   string  | 签名(小写) |    例: 418819b148815894e4abfa944d19f70f      |
+### 签名生成规则
+1. 参数值拼接成字符串, (api.key + time + 请求url路径 + api.secret)
+2. md5生成签名  
+例
+```php
+$apiKey = "absddd"
+$time = "1495519926"
+$urlPath = "/api/v1/tasklog/update-status"
+$apiSecret = "lisixasdse" 
+$sign = md5($apiKey . $time . $urlPath . $apiSecret)
+
+```
+
+## 返回值
 格式 `json`  
 返回参数
 
@@ -8,6 +31,8 @@
 | message |    string   | 状态描述信息 |                   |
 |   data  | object, null |   附加信息   |                   |
   
+
+# 接口定义
 
 ## 异步任务更新执行结果
 
