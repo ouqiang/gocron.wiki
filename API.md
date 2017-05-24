@@ -2,7 +2,8 @@
 
 
 ## 参数及加密方法
-> 使用API前请在配置文件conf/app.ini中配置 api.key, api.secret
+> 使用API前请在配置文件conf/app.ini中配置 api.key, api.secret  
+关闭签名验证, 在配置文件中添加 `api.sign.enable = false`  
 
 | 参数名 |  类型  |     含义     |               备注               |
 |:------:|:------:|:------------:|:--------------------------------:|
