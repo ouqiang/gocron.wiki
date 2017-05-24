@@ -68,6 +68,9 @@ URL地址 `/api/v1/delaytask/push`
 |   url   | string |    回调URL地址    | 长度不能超过128 |  
 | params |   string  | 回调参数 |      长度不能超过256 |
 
+![使用POSTMAN测试](https://cloud.githubusercontent.com/assets/12163055/26383893/2997ecb6-4068-11e7-94b3-b35bc57097ea.png)
 ### 回调
 将以POST方式带上参数`params`访问`url`, 最长执行时间不能超过300秒  
 接收成功返回纯文本`success`, 返回值非`success`, 最多重试2次(每次间隔30秒)  
+
+
