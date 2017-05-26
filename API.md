@@ -34,21 +34,7 @@ $sign = md5($apiKey . $time . $urlPath . $apiSecret)
   
 
 # 接口定义
-
-## 异步任务更新执行结果
-
-URL地址 `/api/v1/tasklog/update-status`   
-请求方式 `GET|POST`  
-请求参数
-
-
-| 参数名 |  类型  |     含义     |               备注               |
-|:------:|:------:|:------------:|:--------------------------------:|
-|   id   | string |    任务id    | 从环境变量`GOCRON_TASK_ID`中获取， |
-| status |   int  | 任务执行结果 |      2: 执行成功 1: 执行失败     |
-| result | string | 任务输出内容 |                                  |   
-
-
+ 
 ## 删除N个月前的定时任务日志, 可加入定时任务
 URL地址 `/api/v1/tasklog/remove/{month}`   
 {month}表示N个月，取值1-12  
