@@ -2,4 +2,5 @@
 * [定时任务](https://github.com/ouqiang/gocron/wiki/定时任务)
 * [延时任务](https://github.com/ouqiang/gocron/wiki/延时任务)
 * [API](https://github.com/ouqiang/gocron/wiki/API)
+* [安全](https://github.com/ouqiang/gocron/wiki/安全)
 * [问题排查](https://github.com/ouqiang/gocron/wiki/问题排查)
