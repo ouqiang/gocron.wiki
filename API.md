@@ -43,7 +43,19 @@ URL地址 `/api/v1/tasklog/remove/{month}`
 * 删除1个月前的日志 `/api/v1/tasklog/remove/1`
 * 删除3个月前的日志 `/api/v1/tasklog/remove/3`
 
-## 新增延时任务
+## 开启定时任务
+URL地址 `/api/v1/task/enable/{task_id}`   
+{task_id}表示任务ID 
+请求方式 `POST`  
+
+
+## 关闭定时任务
+URL地址 `/api/v1/task/disable/{task_id}`   
+{task_id}表示任务ID
+请求方式 `POST`  
+
+
+## 新增延时任务 (v1.0不再支持)
 URL地址 `/api/v1/delaytask/push`   
 请求方式 `POST`   
 请求参数    
