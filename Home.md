@@ -1,6 +1,6 @@
 * [配置文件](https://github.com/ouqiang/gocron/wiki/配置文件)
 * [定时任务](https://github.com/ouqiang/gocron/wiki/定时任务)
 * [API](https://github.com/ouqiang/gocron/wiki/API)
-* [安全](https://github.com/ouqiang/gocron/wiki/安全)
+* [安全-TLS双向认证](https://github.com/ouqiang/gocron/wiki/安全-TLS双向认证)
 * [版本升级](https://github.com/ouqiang/gocron/wiki/版本升级)
 * [问题排查](https://github.com/ouqiang/gocron/wiki/问题排查)
