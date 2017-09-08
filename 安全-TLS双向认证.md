@@ -1,5 +1,6 @@
 ---------- 
-为了确保数据传输及gocron-node安全, 需配置TLS双向认证, v1.2.2版本开始支持
+配置TLS双向认证, v1.2.2版本开始支持  
+为了确保数据传输及任务节点gocron-node安全, 强烈建议开启  
 
 ### 下载证书制作工具
 需安装Go语言
@@ -62,7 +63,12 @@ $ ll
 Root_CA.crt    
 172.16.10.128.key   
 172.16.10.128.crt   
-上面3个文件文件拷贝到gocron-node服务器，启动gocron-node
+上面3个文件文件拷贝到gocron-node服务器  
+修改私钥172.16.10.128.key权限，只能被运行gocron-node的用户读取
+```
+ chown 600 172.16.10.128.key
+```
+启动gocron-node
 ```shell
 ./gocron-node -enable-tls -ca-file Root_CA.crt -cert-file 172.16.10.128.crt -key-file 172.16.10.128.key
 ```
@@ -71,7 +77,12 @@ Root_CA.crt
 Root_CA.key   
 127.0.0.1.crt    
 127.0.0.1.key   
-上面3个文件拷贝到gocron服务器, 配置文件conf/app.ini中添加证书路径
+上面3个文件拷贝到gocron服务器  
+修改私钥127.0.0.1.key权限，只能被运行gocron的用户读取
+```shell
+  chmod 600 127.0.0.1.key  
+```
+配置文件conf/app.ini中添加证书路径
 ```ini
 enable_tls = true
 ca_file    = /path/to/Root_CA.crt
