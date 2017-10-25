@@ -66,7 +66,7 @@ Root_CA.crt
 上面3个文件文件拷贝到gocron-node服务器  
 修改私钥172.16.10.128.key权限，只能被运行gocron-node的用户读取
 ```
- chown 600 172.16.10.128.key
+ chmod 600 172.16.10.128.key
 ```
 启动gocron-node
 ```shell
