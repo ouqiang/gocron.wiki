@@ -34,6 +34,7 @@ $sign = md5($apiKey . $time . $urlPath . $apiSecret)
   
 
 # 接口定义
+> v1.5版本开始前后端分离, 所有后台操作均支持API调用，文档待整理
  
 ## 删除N个月前的定时任务日志, 可加入定时任务
 URL地址 `/api/v1/tasklog/remove/{month}`   
