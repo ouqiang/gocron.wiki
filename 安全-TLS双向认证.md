@@ -74,7 +74,7 @@ Root_CA.crt
 ```
 
 
-Root_CA.key   
+Root_CA.crt  
 127.0.0.1.crt    
 127.0.0.1.key   
 上面3个文件拷贝到gocron服务器  
